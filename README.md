@@ -6,7 +6,7 @@ Currently an AI analyst at Mercor, where I work on LLM evaluation quality assura
 
 ## ⚙️ Stack
 
-**Languages:** Python · C · HTML · CSS
+**Languages:** Python · C · C++
 
 **Libraries:** Pandas · NumPy · Flask · Streamlit
 
